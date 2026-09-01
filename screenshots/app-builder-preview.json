@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "RockHound-Stop Shop",
+      "hasCanvas": false,
+      "bodyTextLen": 2799,
+      "bodyTextHash": "c20af40e163071d18dbddd2eff7675cc54a99700bfee080eaee74dabcbdd1ead",
+      "bodyTextPrefix": "RockHound STOP SHOP COLLECTION PHILOSOPHY SISTER APPS STUDIO FIE",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "RockHound-Stop Shop",
+      "hasCanvas": false,
+      "bodyTextLen": 2744,
+      "bodyTextHash": "d46994450531a294909b3c5125e3d51a7df5eaf681fd54668bcd2dc2c7c2c5d9",
+      "bodyTextPrefix": "RockHound STOP SHOP NOT BULK · HIGH-DOLLAR ONLY · ONE OF A KIND ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}

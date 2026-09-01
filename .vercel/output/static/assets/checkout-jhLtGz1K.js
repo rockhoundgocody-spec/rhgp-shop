@@ -1,0 +1,1 @@
+import{n as e}from"./with-selector-DN3lmfWr.js";import{m as t}from"./index-CASBO_pg.js";var n=e();function r(){return(0,n.jsx)(t,{})}export{r as component};

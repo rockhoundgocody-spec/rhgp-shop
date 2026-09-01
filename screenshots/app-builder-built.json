@@ -1,0 +1,39 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "RockHound-Stop Shop",
+      "hasCanvas": true,
+      "bodyTextLen": 1402,
+      "bodyTextHash": "283ed4773f52095d4562dd09fec5106bc64d18974bfbd0773508869f6726047c",
+      "bodyTextPrefix": "RockHound STOP SHOP COLLECTION STUDIO Inquiry PRIVATE VAULT · BY",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "RockHound-Stop Shop",
+      "hasCanvas": true,
+      "bodyTextLen": 1376,
+      "bodyTextHash": "fb4b2f6314f6273fe5f163bb05942ed28790717a00913e35e9945eca53dfe312",
+      "bodyTextPrefix": "RockHound STOP SHOP PRIVATE VAULT · BY APPOINTMENT Only the rare",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [
+    "BRAND WARNING: this looks like a game/canvas app but src/lib/og/site.json is missing \"type\": \"x:game\". X uses og:type=x:game to present the unfurl as a game card — set it in /workspace/src/lib/og/site.json per /workspace/.grok/skills/og/SKILL.md. Do not invent x:type or overload twitter:card as the game signal.",
+    "BRAND WARNING: this looks like a game/canvas app but /workspace/public/x-banner.jpg is missing. Games need a 50:11 X feed card (1200×264 JPEG) at public/x-banner.jpg — open /workspace/.grok/skills/og/SKILL.md and finish the brand-asset pass."
+  ],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json"
+}
